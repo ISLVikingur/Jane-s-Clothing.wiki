@@ -1,0 +1,1 @@
+Jane's clothing is a data driven application for managing clothing store operations. A front end application is being being developed for managing customer, sale and product information and the details recorded in a corresponding SQL Server 2014 database.
