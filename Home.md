@@ -1,4 +1,4 @@
 Welcome to the Jane's Clothing wiki!
 
-[How Can You Contribute?](https://github.com/ISLVikingur/Jane-s-Clothing/wiki/How-can-you-contribute%3F)
+[https://github.com/ISLVikingur/Jane-s-Clothing/wiki/1.-What-is-Jane's-Clothing%3F](1. What is Jane's Clothing?)
 
