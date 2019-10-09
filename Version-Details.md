@@ -1,2 +1,2 @@
 Version 0.1 
-- Basic interface created.
+- Basic user interface created.
