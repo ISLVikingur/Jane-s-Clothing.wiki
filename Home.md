@@ -8,7 +8,7 @@ Jane's clothing is a data driven application for managing clothing store operati
 
 **How can you contribute?**
 
-You can contribute by directly building the application to meet basic functionality requirements storing and modifying business data.  We are also open to development of additional functionalities, report types etc. that will improve business operational flow and speed, and/or support data analysis and strategy. 
+You can contribute by directly building the application to meet basic functionality requirements for storing and modifying the business data.  We are also open to development of additional functionalities, report types etc. that will improve business operational flow and speed, and/or support data analysis and strategy. 
 
 
 **Version Details**
